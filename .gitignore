@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+questions.db
+questions.db-shm
+questions.db-wal
+.env
